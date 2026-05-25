@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пробный ЕГЭ и ОГЭ — ЕГЭ Сфера</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <div class="top-bar-left">
+                <a href="#">М. «Смоленская» Ул. Арбат, д. 54/2, с. 1</a>
+                <a href="mailto:info@ege-sphere.ru">info@ege-sphere.ru</a>
+            </div>
+            <div class="top-bar-right">
+                <a href="tel:+79169981770">+7 916 998-17-70</a>
+                <a href="tel:+74957860276">+7 495 786-02-76</a>
+                <a href="https://t.me/" class="tg-icon" aria-label="Telegram">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo">
+                <div class="logo-text">ЕГЭ <span>СФЕРА</span></div>
+            </a>
+            <nav class="nav">
+                <div class="nav-item">
+                    ЕГЭ
+                    <div class="nav-dropdown">
+                        <a href="#">Математика</a>
+                        <a href="#">Русский язык</a>
+                        <a href="#">Литература</a>
+                        <a href="#">Английский язык</a>
+                        <a href="#">Обществознание</a>
+                        <a href="#">Биология</a>
+                        <a href="#">Химия</a>
+                        <a href="#">Физика</a>
+                        <a href="#">Информатика</a>
+                        <a href="#">История</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    ОГЭ
+                    <div class="nav-dropdown">
+                        <a href="#">Математика</a>
+                        <a href="#">Русский язык</a>
+                        <a href="#">Литература</a>
+                        <a href="#">Английский язык</a>
+                        <a href="#">Обществознание</a>
+                        <a href="#">Биология</a>
+                        <a href="#">Химия</a>
+                        <a href="#">Физика</a>
+                        <a href="#">Информатика</a>
+                        <a href="#">История</a>
+                    </div>
+                </div>
+                <div class="nav-item active">Пробный ЕГЭ и ОГЭ</div>
+                <div class="nav-item">
+                    Частная школа
+                    <div class="nav-dropdown">
+                        <a href="#">О школе</a>
+                        <a href="#">5-8 класс</a>
+                        <a href="#">9-11 класс</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    Полезно
+                    <div class="nav-dropdown">
+                        <a href="#">Онлайн</a>
+                        <a href="#">Курс для родителей</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    О нас
+                    <div class="nav-dropdown">
+                        <a href="#">Контакты</a>
+                        <a href="#">Преподаватели</a>
+                        <a href="#">Родителям</a>
+                        <a href="#">Отзывы</a>
+                        <a href="#">Сведения об организации</a>
+                    </div>
+                </div>
+            </nav>
+            <button class="btn-callback" onclick="openPopup()">Обратный звонок</button>
+            <div class="burger" onclick="toggleMobileMenu()">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="mobile-menu-close" onclick="toggleMobileMenu()">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 1L15 15M15 1L1 15" stroke="#101e31" stroke-width="2"/></svg>
+        </button>
+        <a href="#">ЕГЭ</a>
+        <div class="mobile-submenu">
+            <a href="#">Математика</a><a href="#">Русский язык</a><a href="#">Литература</a>
+            <a href="#">Английский язык</a><a href="#">Обществознание</a><a href="#">Биология</a>
+            <a href="#">Химия</a><a href="#">Физика</a><a href="#">Информатика</a><a href="#">История</a>
+        </div>
+        <a href="#">ОГЭ</a>
+        <div class="mobile-submenu">
+            <a href="#">Математика</a><a href="#">Русский язык</a><a href="#">Литература</a>
+            <a href="#">Английский язык</a><a href="#">Обществознание</a><a href="#">Биология</a>
+            <a href="#">Химия</a><a href="#">Физика</a><a href="#">Информатика</a><a href="#">История</a>
+        </div>
+        <a href="#" style="color:#101e31;font-weight:600;">Пробный ЕГЭ и ОГЭ</a>
+        <a href="#">Частная школа</a>
+        <a href="#">Полезно</a>
+        <a href="#">О нас</a>
+        <a href="#" onclick="openPopup();toggleMobileMenu();" style="color:#a9162e;font-weight:600;border:none;margin-top:20px;">Обратный звонок</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <!-- 1. РАСПИСАНИЕ -->
+        <section class="schedule-section">
+            <div class="section-inner">
+                <h1 class="schedule-title">Расписание пробных ЕГЭ и ОГЭ в мае и июне 2026</h1>
+                <p class="schedule-subtitle">Регистрация проходит автоматически сразу после оплаты онлайн</p>
+
+                <div class="schedule-grid">
+                    <!-- Русский язык -->
+                    <div class="exam-card">
+                        <div class="exam-card-header blue">Русский язык</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 18 мая</div>
+                            <div class="exam-card-date">Пробный ОГЭ — 25 мая</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Математика профиль -->
+                    <div class="exam-card">
+                        <div class="exam-card-header blue">Математика профиль</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 24 мая</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Математика база -->
+                    <div class="exam-card">
+                        <div class="exam-card-header green">Математика база</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 24 мая</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Литература -->
+                    <div class="exam-card">
+                        <div class="exam-card-header purple">Литература</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 1 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Обществознание -->
+                    <div class="exam-card">
+                        <div class="exam-card-header blue">Обществознание</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 31 мая</div>
+                            <div class="exam-card-date">Пробный ОГЭ — 7 июня</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Химия -->
+                    <div class="exam-card">
+                        <div class="exam-card-header teal">Химия</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 7 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Биология -->
+                    <div class="exam-card">
+                        <div class="exam-card-header green">Биология</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 8 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Английский язык -->
+                    <div class="exam-card">
+                        <div class="exam-card-header blue">Английский язык</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 14 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Информатика -->
+                    <div class="exam-card">
+                        <div class="exam-card-header darkblue">Информатика</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 15 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- История -->
+                    <div class="exam-card">
+                        <div class="exam-card-header orange">История</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 21 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- Физика -->
+                    <div class="exam-card">
+                        <div class="exam-card-header blue">Физика</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 22 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                    <!-- География -->
+                    <div class="exam-card">
+                        <div class="exam-card-header green">География</div>
+                        <div class="exam-card-body">
+                            <div class="exam-card-date">Пробный ЕГЭ — 28 июня</div>
+                            <div class="exam-card-date">Все варианты</div>
+                            <div class="exam-card-links">
+                                <a href="#">Все предметы</a>
+                                <a href="#">Все предметы</a>
+                            </div>
+                            <div class="exam-card-price">Все предметы</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Controls -->
+                <div class="schedule-controls">
+                    <div class="schedule-controls-left">
+                        <label>Настройка для собеседования</label>
+                        <select>
+                            <option>Выбранные курсы</option>
+                            <option>Все курсы</option>
+                        </select>
+                        <label>Узнать о курсе</label>
+                    </div>
+                    <div class="schedule-controls-right">
+                        <input type="text" placeholder="Поиск Курса">
+                        <button class="btn-search">Каталог</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. ЧЕМ ПОМОГУТ -->
+        <section class="benefits-section">
+            <div class="benefits-inner">
+                <div class="benefits-top">
+                    <div>
+                        <h2 class="benefits-heading">Чем помогут<br>пробные ЕГЭ и ОГЭ?</h2>
+                    </div>
+                    <div>
+                        <p class="benefits-text">Тренировочный формат ЕГЭ или ОГЭ, на которых школьник может проверить свои знания, найти слабые стороны в подготовке, оценить реальные шансы на&nbsp;экзамене, а также получить навыки работы с экзаменационными бланками и заданиями. Только польза!</p>
+                    </div>
+                </div>
+                <div class="benefits-buttons">
+                    <button class="benefit-btn" onclick="openPopup()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        Понимать формат и структуру ЕГЭ
+                    </button>
+                    <button class="benefit-btn" onclick="openPopup()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                        Решать актуальные задания
+                    </button>
+                    <button class="benefit-btn" onclick="openPopup()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                        Понимать формат и структуру ОГЭ
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. КАК ПРОХОДИТ -->
+        <section class="how-section">
+            <div class="how-inner">
+                <h2 class="how-title">Как проходит пробный ЕГЭ в сфере</h2>
+
+                <div class="how-steps">
+                    <!-- Шаг 1 -->
+                    <div class="how-step">
+                        <div class="step-content">
+                            <h3>Регистрация</h3>
+                            <p>Вы выбираете в нашей таблице и указываете по нужному предмету, нужную форму и нажимаете на кнопку подробнее.</p>
+                            <p style="margin-top:10px;">После автоматической регистрации вы получите подтверждение на почту.</p>
+                        </div>
+                        <div class="step-center">
+                            <div class="step-number">1</div>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-image">
+                            <div class="step-image-placeholder">Фото регистрации</div>
+                        </div>
+                    </div>
+                    <!-- Шаг 2 -->
+                    <div class="how-step">
+                        <div class="step-image">
+                            <div class="step-image-placeholder">Фото оплаты</div>
+                        </div>
+                        <div class="step-center">
+                            <div class="step-number">2</div>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Оплата</h3>
+                            <p>Стоимость пробного ЕГЭ или ОГЭ &mdash; онлайн оплата банковской картой. После оплаты на указанную вами почту придёт письмо с подтверждением.</p>
+                        </div>
+                    </div>
+                    <!-- Шаг 3 -->
+                    <div class="how-step">
+                        <div class="step-content">
+                            <h3>Пробный ЕГЭ и ОГЭ</h3>
+                            <p>Каждый участник получает индивидуальный комплект заданий, составленный экспертными методистами в формате и строгом соответствии с форматом Единого Государственного экзамена (ЕГЭ) и Основного Государственного экзамена (ОГЭ).</p>
+                            <p style="margin-top:10px;">Написание пробного ЕГЭ проходит в центре Москвы и в нашей онлайн школе.</p>
+                        </div>
+                        <div class="step-center">
+                            <div class="step-number">3</div>
+                            <div class="step-line"></div>
+                        </div>
+                        <div class="step-image">
+                            <div class="step-image-placeholder">Фото экзамена</div>
+                        </div>
+                    </div>
+                    <!-- Шаг 4 -->
+                    <div class="how-step">
+                        <div class="step-image">
+                            <div class="step-image-placeholder">Фото результатов</div>
+                        </div>
+                        <div class="step-center">
+                            <div class="step-number">4</div>
+                        </div>
+                        <div class="step-content">
+                            <h3>Результаты</h3>
+                            <p>Результаты работ проверяются действующими экспертами ЕГЭ.</p>
+                            <p style="margin-top:10px;">Каждый участник получает подробный анализ и оценку работы. Баллы по ЕГЭ и ОГЭ, а также, если есть ошибки, с их разбором.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. ПРЕДМЕТЫ -->
+        <section class="subjects-section">
+            <div class="subjects-inner">
+                <h2 class="subjects-title">Проводим репетиционные ЕГЭ и ОГЭ</h2>
+                <p class="subjects-title-sub">по следующим предметам:</p>
+
+                <div class="subjects-content">
+                    <div class="subjects-price-block">
+                        <div class="subjects-price-label">Стоимость Пробного ЕГЭ и ОГЭ</div>
+                        <div class="subjects-price">2 000 рублей</div>
+                        <div class="subjects-price-note">
+                            <p>Акция: 2 предмета после чего полностью возвращаем стоимость</p>
+                            <p style="margin-top:10px;">Регистрация проходит по ссылке в таблице или по номерам: +7 916 998-17-70, +7 495 786-02-76</p>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="subjects-tags">
+                            <button class="subject-tag active">Математика</button>
+                            <button class="subject-tag">Русский язык</button>
+                            <button class="subject-tag">Английский язык (без разговорной части)</button>
+                            <button class="subject-tag">Обществознание</button>
+                            <button class="subject-tag">Биология (без практической части)</button>
+                            <button class="subject-tag">Химия</button>
+                            <button class="subject-tag">Физика</button>
+                            <button class="subject-tag">Литература</button>
+                            <button class="subject-tag">Информатика</button>
+                            <button class="subject-tag">История</button>
+                            <button class="subject-tag">География</button>
+                        </div>
+                        <div class="subjects-note">
+                            <p>КИМы соответствуют демоверсии 2026 года.</p>
+                            <p>Экзамен в стандартном формате на бланках.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. CTA FORM -->
+        <section class="cta-form-section">
+            <div class="cta-form-inner">
+                <p class="cta-form-text">
+                    <strong>Для записи на пробный экзамен,</strong><br>
+                    если проводимая себе<br>
+                    и Вы не можете зарегистрироваться через календарь,<br>
+                    заполните форму ниже.
+                </p>
+                <button class="signup-btn" onclick="openPopup()">Записаться на пробный экзамен</button>
+            </div>
+        </section>
+
+        <!-- 6. SIGNUP CARD -->
+        <section class="signup-section">
+            <div class="signup-card">
+                <div>
+                    <h2>Записать<br>на пробный ЕГЭ</h2>
+                    <div class="signup-card-info">
+                        <p>Каждую субботу и по будням с 15:00 до 18:00</p>
+                    </div>
+                </div>
+                <div class="signup-card-right">
+                    <button class="signup-btn" onclick="openPopup()">Записаться</button>
+                    <div class="signup-link">
+                        <a href="#">Как ещё с нами можно связаться?</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. ПРИМЕР ПРОВЕРЕННОЙ РАБОТЫ -->
+        <section class="example-section">
+            <div class="example-inner">
+                <h2 class="example-title">Пример проверенной работы</h2>
+                <div class="example-images">
+                    <div class="example-img-placeholder">Пример работы 1</div>
+                    <div class="example-img-placeholder">Пример работы 2</div>
+                    <div class="example-img-placeholder">Пример работы 3</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. О НАС -->
+        <section class="about-section">
+            <div class="about-inner">
+                <div class="about-image-placeholder">Фото центра</div>
+                <div class="about-content">
+                    <h2>О нас</h2>
+                    <p>Сегодня «ЕГЭ Сфера» — успешная развивающаяся и востребованная образовательная площадка, представляющая большой выбор предметов для подготовки к единственному по формату ЕГЭ.</p>
+                    <p>Преподавательский состав организации представлен действующими экспертами ЕГЭ, кандидатами и докторами наук, преподавателями лучших вузов страны.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. ПРЕПОДАВАТЕЛИ -->
+        <section class="teachers-section">
+            <div class="teachers-inner">
+                <h2 class="teachers-title">Преподаватели-профессионалы</h2>
+
+                <div class="teachers-tabs">
+                    <button class="teacher-tab active" data-subject="all">Математика</button>
+                    <button class="teacher-tab" data-subject="russian">Русский язык и литература</button>
+                    <button class="teacher-tab" data-subject="history">История и обществознание</button>
+                    <button class="teacher-tab" data-subject="physics">Физика</button>
+                    <button class="teacher-tab" data-subject="english">Английский язык</button>
+                    <button class="teacher-tab" data-subject="bio">Биология и химия</button>
+                    <button class="teacher-tab" data-subject="info">Информатика</button>
+                </div>
+
+                <div class="teachers-grid">
+                    <div class="teacher-card" data-subject="all">
+                        <div class="teacher-photo">Фото</div>
+                        <div class="teacher-card-body">
+                            <h4>Ермакова Алина Сергеевна</h4>
+                            <p>Педагогический стаж — 8 лет</p>
+                        </div>
+                    </div>
+                    <div class="teacher-card" data-subject="all">
+                        <div class="teacher-photo">Фото</div>
+                        <div class="teacher-card-body">
+                            <h4>Соснов Алекс Сергеевич</h4>
+                            <p>Педагогический стаж — 10 лет</p>
+                        </div>
+                    </div>
+                    <div class="teacher-card" data-subject="russian">
+                        <div class="teacher-photo">Фото</div>
+                        <div class="teacher-card-body">
+                            <h4>Новикова Елена</h4>
+                            <p>Педагогический стаж — 12 лет</p>
+                        </div>
+                    </div>
+                    <div class="teacher-card" data-subject="history">
+                        <div class="teacher-photo">Фото</div>
+                        <div class="teacher-card-body">
+                            <h4>Петров Дмитрий</h4>
+                            <p>Педагогический стаж — 15 лет</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. FAQ -->
+        <section class="faq-section">
+            <div class="faq-inner">
+                <h2 class="faq-title">Отвечаем на вопросы<br>о курсах пробных к ЕГЭ</h2>
+
+                <div class="faq-item">
+                    <button class="faq-question">Что такое пробный ЕГЭ?</button>
+                    <div class="faq-answer">
+                        <p>Пробный ЕГЭ — это репетиционный экзамен, который проводится в условиях, максимально приближенных к реальному ЕГЭ. Вы получаете индивидуальный комплект заданий (КИМ), бланки ответов и ограниченное время на выполнение работы.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Как проходит пробный экзамен?</button>
+                    <div class="faq-answer">
+                        <p>Экзамен проходит в нашем центре на Арбате или онлайн. Вы регистрируетесь, оплачиваете участие, приходите в назначенное время и выполняете задания в формате реального ЕГЭ. Результаты проверяются экспертами в течение нескольких дней.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Сколько стоит пробный ЕГЭ?</button>
+                    <div class="faq-answer">
+                        <p>Стоимость пробного ЕГЭ и ОГЭ составляет 2 000 рублей за один предмет. Действуют акции при записи на два и более предмета.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Кто проверяет работы?</button>
+                    <div class="faq-answer">
+                        <p>Работы проверяют действующие эксперты ЕГЭ с опытом работы в предметных комиссиях. Каждый участник получает подробный разбор ошибок и рекомендации по подготовке.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Можно ли сдать пробный ЕГЭ онлайн?</button>
+                    <div class="faq-answer">
+                        <p>Да, мы проводим пробные ЕГЭ как в очном формате в нашем центре в Москве, так и в онлайн-формате. При онлайн-сдаче вы получаете те же КИМы и бланки в электронном виде.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">Когда будут результаты?</button>
+                    <div class="faq-answer">
+                        <p>Результаты пробного ЕГЭ приходят на вашу электронную почту в течение 5-7 рабочих дней после сдачи экзамена. Вместе с баллами вы получите подробный анализ работы.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div><!-- /main-content -->
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ЕГЭ</h4>
+                <a href="#">Математика</a><a href="#">Русский язык</a><a href="#">Обществознание</a>
+                <a href="#">Английский язык</a><a href="#">Биология</a><a href="#">Химия</a>
+                <a href="#">Физика</a><a href="#">Информатика</a><a href="#">История</a><a href="#">Литература</a>
+            </div>
+            <div class="footer-col">
+                <h4>ОГЭ</h4>
+                <a href="#">Математика</a><a href="#">Русский язык</a><a href="#">Обществознание</a>
+                <a href="#">Английский язык</a><a href="#">Биология</a><a href="#">Химия</a>
+                <a href="#">Физика</a><a href="#">Информатика</a><a href="#">История</a><a href="#">Литература</a>
+            </div>
+            <div class="footer-col">
+                <h4>О нас</h4>
+                <a href="#">Контакты</a><a href="#">Преподаватели</a><a href="#">Родителям</a>
+                <a href="#">Отзывы</a><a href="#">Частная школа</a><a href="#">Онлайн обучение</a>
+                <a href="#">Сведения об организации</a>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>М. «Смоленская»<br>Ул. Арбат, д. 54/2, с. 1</p><br>
+                <a href="tel:+79169981770">+7 916 998-17-70</a>
+                <a href="tel:+74957860276">+7 495 786-02-76</a>
+                <a href="mailto:info@ege-sphere.ru">info@ege-sphere.ru</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2024 ЕГЭ Сфера. Все права защищены.</span>
+            <a href="#">Политика конфиденциальности</a>
+        </div>
+    </footer>
+
+    <!-- Popup Form -->
+    <div class="popup-overlay" id="popupOverlay">
+        <div class="popup">
+            <button class="popup-close" onclick="closePopup()">
+                <svg viewBox="0 0 16 16" fill="none"><path d="M1 1L15 15M15 1L1 15" stroke="currentColor" stroke-width="2"/></svg>
+            </button>
+            <div id="formContent">
+                <h2>Оставьте заявку</h2>
+                <p class="popup-desc">Мы свяжемся с вами и ответим на вопросы</p>
+                <form id="requestForm" onsubmit="submitForm(event)">
+                    <div class="form-group">
+                        <input type="text" id="formName" placeholder="Ваше имя" required>
+                        <div class="error" id="nameError">Обязательное поле</div>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="formEmail" placeholder="E-mail" required>
+                        <div class="error" id="emailError">Ошибка в e-mail</div>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="formPhone" placeholder="+7 (___) ___-__-__" required>
+                        <div class="error" id="phoneError">Ошибка в телефоне</div>
+                    </div>
+                    <button type="submit" class="form-submit">Отправить</button>
+                    <p class="form-privacy">*Нажимая на кнопку, вы соглашаетесь с <a href="#" style="text-decoration:underline;">политикой в области обработки и защиты персональных данных</a></p>
+                </form>
+            </div>
+            <div class="form-success" id="formSuccess">
+                <h3>Спасибо!</h3>
+                <p>Мы получили вашу заявку и свяжемся с вами в ближайшее время.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
